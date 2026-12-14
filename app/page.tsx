@@ -1,12 +1,12 @@
 const floors = [
-  { floor: "8F", name: "루프탑 라운지", detail: "도심을 바라보는 열린 휴식 공간" },
-  { floor: "7F", name: "오피스", detail: "집중과 협업을 위한 업무 공간" },
-  { floor: "6F", name: "오피스", detail: "유연하게 사용할 수 있는 사무실" },
-  { floor: "5F", name: "클리닉", detail: "편안한 진료와 케어 공간" },
-  { floor: "4F", name: "멘토즈 독서실", detail: "집중해서 공부할 수 있는 학습 공간" },
-  { floor: "3F", name: "다이닝", detail: "좋은 식사와 만남이 있는 곳" },
-  { floor: "2F", name: "카페 & 리테일", detail: "잠시 머물고 싶은 일상의 공간" },
-  { floor: "1F", name: "웰컴 라운지", detail: "누구나 편히 맞이하는 건물의 첫인상" },
+  { floor: "8F", name: "UBK", detail: "UPGRADE BTM KOREA" },
+  { floor: "7F", name: "타임PLUS학원", detail: "초등 영재관" },
+  { floor: "6F", name: "타임학원", detail: "중·고등관" },
+  { floor: "5F", name: "프리미엄 1:1 PT센터", detail: "다이어트 · 통증 케어 · 자세 개선" },
+  { floor: "4F", name: "멘토즈 스터디카페", detail: "집중을 위한 학습 공간" },
+  { floor: "3F", name: "움직이는 수학: 밈", detail: "수학 교육" },
+  { floor: "2F", name: "한동헤어", detail: "헤어 살롱" },
+  { floor: "1F", name: "입점 정보 확인 중", detail: "자세한 내용은 문의해 주세요" },
 ];
 
 export default function Home() {
