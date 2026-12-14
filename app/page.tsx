@@ -3,7 +3,7 @@ const floors = [
   { floor: "7F", name: "오피스", detail: "집중과 협업을 위한 업무 공간" },
   { floor: "6F", name: "오피스", detail: "유연하게 사용할 수 있는 사무실" },
   { floor: "5F", name: "클리닉", detail: "편안한 진료와 케어 공간" },
-  { floor: "4F", name: "스튜디오", detail: "창작과 배움이 이어지는 공간" },
+  { floor: "4F", name: "멘토즈 독서실", detail: "집중해서 공부할 수 있는 학습 공간" },
   { floor: "3F", name: "다이닝", detail: "좋은 식사와 만남이 있는 곳" },
   { floor: "2F", name: "카페 & 리테일", detail: "잠시 머물고 싶은 일상의 공간" },
   { floor: "1F", name: "웰컴 라운지", detail: "누구나 편히 맞이하는 건물의 첫인상" },
