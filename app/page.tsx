@@ -5,7 +5,7 @@ const floors = [
   { floor: "5F", name: "프리미엄 1:1 PT센터", detail: "다이어트 · 통증 케어 · 자세 개선" },
   { floor: "4F", name: "멘토즈 스터디카페", detail: "집중을 위한 학습 공간" },
   { floor: "3F", name: "움직이는 수학: 밈", detail: "수학 교육" },
-  { floor: "2F", name: "한동헤어", detail: "헤어 살롱" },
+  { floor: "2F", name: "하둔헤어", detail: "헤어 살롱" },
   { floor: "1F", name: "입점 정보 확인 중", detail: "자세한 내용은 문의해 주세요" },
 ];
 
