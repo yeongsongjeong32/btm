@@ -41,9 +41,9 @@ export default function Home() {
         <div className="floor-list">{floors.map((item) => <a className="floor-row" href="#location" key={item.floor}><span className="floor-number">{item.floor}</span><span className="floor-name">{item.name}</span><span className="floor-detail">{item.detail}</span><span className="floor-arrow">↗</span></a>)}</div>
       </section>
 
-      <section className="visit" id="location"><div className="visit-image" role="img" aria-label="따뜻한 빛이 비치는 건축 공간" /><div className="visit-content"><p className="eyebrow light">COME AND VISIT</p><h2>도심 한가운데,<br />편리하게 만나는 공간.</h2><p>대중교통과 주요 도로를 편리하게 이용할 수 있습니다.<br />정확한 주소와 교통 안내를 준비 중입니다.</p><a className="hero-button" href="mailto:hello@example.com">방문 및 임대 문의 <span>↗</span></a></div></section>
+      <section className="visit" id="location"><div className="visit-image" role="img" aria-label="따뜻한 빛이 비치는 건축 공간" /><div className="visit-content"><p className="eyebrow light">COME AND VISIT</p><h2>도심 한가운데,<br />편리하게 만나는 공간.</h2><p>부산광역시 동래구 여고로51번길 12</p><a className="hero-button" href="https://map.kakao.com/link/search/부산광역시%20동래구%20여고로51번길%2012" target="_blank" rel="noreferrer">지도에서 위치 보기 <span>↗</span></a></div></section>
 
-      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">B</span><span>BTM<span className="brand-sub"> BUILDING</span></span></a><div className="footer-info"><p>BTM 빌딩</p><p>주소 및 대표 연락처를 입력해 주세요.</p></div><div className="footer-right"><a href="mailto:hello@example.com">hello@example.com</a><span>© 2026 BTM BUILDING. ALL RIGHTS RESERVED.</span></div></footer>
+      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">B</span><span>BTM<span className="brand-sub"> BUILDING</span></span></a><div className="footer-info"><p>BTM 빌딩</p><p>부산광역시 동래구 여고로51번길 12</p></div><div className="footer-right"><a href="mailto:hello@example.com">hello@example.com</a><span>© 2026 BTM BUILDING. ALL RIGHTS RESERVED.</span></div></footer>
     </main>
   );
 }
