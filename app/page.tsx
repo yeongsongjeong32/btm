@@ -1,4 +1,5 @@
 import ZoomableBuildingPhoto from "./ZoomableBuildingPhoto";
+import BtmLogo from "./BtmLogo";
 
 const floors = [
   { floor: "8F", name: "UBK", detail: "UPGRADE BTM KOREA" },
@@ -15,7 +16,7 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
-        <a className="brand" href="#home" aria-label="BTM 빌딩 홈"><span className="brand-mark">B</span><span>BTM<span className="brand-sub"> BUILDING</span></span></a>
+        <a className="brand" href="#home" aria-label="BTM 빌딩 홈"><BtmLogo /></a>
         <nav aria-label="주요 메뉴"><a href="#about">건물 소개</a><a href="#directory">층별 안내</a><a href="#location">오시는 길</a></nav>
         <a className="contact-link" href="tel:+821031312240">전화 문의 <span>↗</span></a>
       </header>
@@ -39,13 +40,13 @@ export default function Home() {
       </section>
 
       <section className="directory section" id="directory">
-        <div className="directory-head"><div><p className="eyebrow accent">FLOOR DIRECTORY</p><h2>층별 안내</h2></div><p>필요한 공간을 한눈에 확인해 보세요.<br />층별 구성은 입점 현황에 따라 달라질 수 있습니다.</p></div>
+        <div className="directory-head"><div><p className="eyebrow accent">WORKING TOGETHER · BTM TENANTS</p><h2>층별 안내</h2></div><p>필요한 공간을 한눈에 확인해 보세요.<br />층별 구성은 입점 현황에 따라 달라질 수 있습니다.</p></div>
         <div className="floor-list">{floors.map((item) => <a className="floor-row" href="#location" key={item.floor}><span className="floor-number">{item.floor}</span><span className="floor-name">{item.name}</span><span className="floor-detail">{item.detail}</span><span className="floor-arrow">↗</span></a>)}</div>
       </section>
 
-      <section className="visit" id="location"><div className="visit-image" role="img" aria-label="BTM 빌딩 방문 안내" /><div className="visit-content"><p className="eyebrow light">COME AND VISIT</p><h2>방문 및 임대 문의</h2><p>부산광역시 동래구 여고로51번길 12</p><div className="contact-details"><a className="phone" href="tel:+821031312240">010-3131-2240</a><a className="email" href="mailto:btm01@naver.com">btm01@naver.com</a></div><a className="hero-button" href="https://map.naver.com/p/search/부산광역시%20동래구%20여고로51번길%2012" target="_blank" rel="noreferrer">네이버 지도에서 위치 보기 <span>↗</span></a></div></section>
+      <section className="visit" id="location"><div className="visit-image" role="img" aria-label="BTM 빌딩 방문 안내" /><div className="visit-content"><p className="eyebrow light">COME AND VISIT</p><h2>방문 및 임대 문의</h2><p>부산광역시 동래구 여고로51번길 12</p><a className="talk-circle" href="mailto:btm01@naver.com">Let’s talk <span>↗</span></a><div className="contact-details"><a className="phone" href="tel:+821031312240">010-3131-2240</a><a className="email" href="mailto:btm01@naver.com">btm01@naver.com</a></div><a className="hero-button" href="https://map.naver.com/p/search/부산광역시%20동래구%20여고로51번길%2012" target="_blank" rel="noreferrer">네이버 지도에서 위치 보기 <span>↗</span></a></div></section>
 
-      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">B</span><span>BTM<span className="brand-sub"> BUILDING</span></span></a><div className="footer-info"><p>BTM 빌딩</p><p>부산광역시 동래구 여고로51번길 12</p></div><div className="footer-right"><a href="tel:+821031312240">010-3131-2240</a><a href="mailto:btm01@naver.com">btm01@naver.com</a><span>© 2026 BTM BUILDING. ALL RIGHTS RESERVED.</span></div></footer>
+      <footer className="footer"><div className="footer-top"><a className="footer-brand" href="#home"><BtmLogo /></a><div className="footer-info"><p>BTM 빌딩</p><p>부산광역시 동래구 여고로51번길 12</p></div><div className="footer-right"><a href="tel:+821031312240">010-3131-2240</a><a href="mailto:btm01@naver.com">btm01@naver.com</a></div></div><div className="footer-mega" aria-hidden="true">BTM<span>®</span></div><div className="footer-bottom"><span>© 2026 BTM BUILDING. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
     </main>
   );
 }
