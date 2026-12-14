@@ -1,3 +1,5 @@
+import ZoomableBuildingPhoto from "./ZoomableBuildingPhoto";
+
 const floors = [
   { floor: "8F", name: "UBK", detail: "UPGRADE BTM KOREA" },
   { floor: "7F", name: "타임PLUS학원", detail: "초등 영재관" },
@@ -19,7 +21,7 @@ export default function Home() {
       </header>
 
       <section className="hero" id="home">
-        <div className="hero-image" role="img" aria-label="부산 동래구에 위치한 BTM 빌딩 외관" />
+        <ZoomableBuildingPhoto />
         <div className="hero-shade" />
         <div className="hero-content">
           <p className="eyebrow light">A PLACE TO GROW TOGETHER</p>
