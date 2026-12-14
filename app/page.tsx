@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
-        <a className="brand" href="#home" aria-label="온결빌딩 홈"><span className="brand-mark">O</span><span>ONGYEOL<span className="brand-sub"> BUILDING</span></span></a>
+        <a className="brand" href="#home" aria-label="BTM 빌딩 홈"><span className="brand-mark">B</span><span>BTM<span className="brand-sub"> BUILDING</span></span></a>
         <nav aria-label="주요 메뉴"><a href="#about">건물 소개</a><a href="#directory">층별 안내</a><a href="#location">오시는 길</a></nav>
         <a className="contact-link" href="mailto:hello@example.com">임대 문의 <span>↗</span></a>
       </header>
@@ -24,7 +24,7 @@ export default function Home() {
         <div className="hero-content">
           <p className="eyebrow light">A PLACE TO GROW TOGETHER</p>
           <h1>좋은 공간이<br />좋은 하루를 만듭니다.</h1>
-          <p className="hero-copy">일과 쉼, 그리고 새로운 만남이 자연스럽게 이어지는 곳.<br />온결빌딩에서 당신의 다음 이야기를 시작하세요.</p>
+          <p className="hero-copy">일과 쉼, 그리고 새로운 만남이 자연스럽게 이어지는 곳.<br />BTM 빌딩에서 당신의 다음 이야기를 시작하세요.</p>
           <a className="hero-button" href="#about">건물 둘러보기 <span>↓</span></a>
         </div>
         <div className="hero-note"><span>01 — 08</span><span>서울의 새로운 일상</span></div>
@@ -32,7 +32,7 @@ export default function Home() {
 
       <section className="intro section" id="about">
         <div className="intro-label"><span className="eyebrow">THE BUILDING</span><span className="line" /></div>
-        <div className="intro-main"><p className="eyebrow accent">SPACE FOR EVERYDAY</p><h2>도시에 여유를 더하는<br /><em>8층의 새로운 기준.</em></h2><p className="body-copy">온결빌딩은 사람과 공간, 일상이 조화롭게 연결되는 도심 속 복합 공간입니다. 세심하게 설계된 공간과 편리한 접근성으로 머무는 모든 순간에 좋은 경험을 전합니다.</p><a className="text-link" href="#directory">층별 공간 살펴보기 <span>↗</span></a></div>
+        <div className="intro-main"><p className="eyebrow accent">SPACE FOR EVERYDAY</p><h2>도시에 여유를 더하는<br /><em>8층의 새로운 기준.</em></h2><p className="body-copy">BTM 빌딩은 사람과 공간, 일상이 조화롭게 연결되는 도심 속 복합 공간입니다. 세심하게 설계된 공간과 편리한 접근성으로 머무는 모든 순간에 좋은 경험을 전합니다.</p><a className="text-link" href="#directory">층별 공간 살펴보기 <span>↗</span></a></div>
         <div className="intro-stat"><strong>8</strong><span>FLOORS<br />OF POSSIBILITY</span></div>
       </section>
 
@@ -43,7 +43,7 @@ export default function Home() {
 
       <section className="visit" id="location"><div className="visit-image" role="img" aria-label="따뜻한 빛이 비치는 건축 공간" /><div className="visit-content"><p className="eyebrow light">COME AND VISIT</p><h2>도심 한가운데,<br />편리하게 만나는 공간.</h2><p>대중교통과 주요 도로를 편리하게 이용할 수 있습니다.<br />정확한 주소와 교통 안내를 준비 중입니다.</p><a className="hero-button" href="mailto:hello@example.com">방문 및 임대 문의 <span>↗</span></a></div></section>
 
-      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">O</span><span>ONGYEOL<span className="brand-sub"> BUILDING</span></span></a><div className="footer-info"><p>온결빌딩</p><p>주소 및 대표 연락처를 입력해 주세요.</p></div><div className="footer-right"><a href="mailto:hello@example.com">hello@example.com</a><span>© 2026 ON GYEOL BUILDING. ALL RIGHTS RESERVED.</span></div></footer>
+      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">B</span><span>BTM<span className="brand-sub"> BUILDING</span></span></a><div className="footer-info"><p>BTM 빌딩</p><p>주소 및 대표 연락처를 입력해 주세요.</p></div><div className="footer-right"><a href="mailto:hello@example.com">hello@example.com</a><span>© 2026 BTM BUILDING. ALL RIGHTS RESERVED.</span></div></footer>
     </main>
   );
 }
