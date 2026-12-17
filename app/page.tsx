@@ -16,6 +16,7 @@ const floors = [
 export default function Home() {
   return (
     <main>
+      <div className="snowfall" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <i key={i} />)}</div>
       <header className="topbar">
         <a className="brand" href="#home" aria-label="BTM 빌딩 홈"><BtmLogo /></a>
         <nav aria-label="주요 메뉴"><a href="#about">빌딩 소개</a><a href="#directory">층별 안내</a><a href="#location">위치 및 문의</a></nav>
