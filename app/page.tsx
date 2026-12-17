@@ -3,14 +3,14 @@ import ZoomableBuildingPhoto from "./ZoomableBuildingPhoto";
 import BtmLogo from "./BtmLogo";
 
 const floors = [
-  { floor: "08", name: "UBK", detail: "UPGRADE BTM KOREA", kind: "BUSINESS", image: "/images/floors/08-business.svg", imageAlt: "창가 책상과 노트북이 있는 사무 공간" },
-  { floor: "07", name: "타임PLUS학원", detail: "초등 영재관", kind: "EDUCATION", image: "/images/floors/07-elementary-academy.svg", imageAlt: "별 그림과 책상이 있는 밝은 초등 교실" },
-  { floor: "06", name: "타임학원", detail: "중·고등관", kind: "EDUCATION", image: "/images/floors/06-middle-high-academy.svg", imageAlt: "칠판과 도형이 있는 중고등 수업 공간" },
-  { floor: "05", name: "프리미엄 1:1 PT센터", detail: "다이어트 · 통증 케어 · 자세 개선", kind: "WELLNESS", image: "/images/floors/05-pt-studio.svg", imageAlt: "덤벨과 매트가 놓인 퍼스널 트레이닝 공간" },
-  { floor: "04", name: "멘토즈 스터디카페", detail: "집중을 위한 학습 공간", kind: "STUDY", image: "/images/floors/04-study-cafe.svg", imageAlt: "책과 스탠드 조명이 놓인 조용한 학습 공간" },
-  { floor: "03", name: "움직이는 수학: 밈", detail: "수학 교육", kind: "EDUCATION", image: "/images/floors/03-math-class.svg", imageAlt: "도형과 교구를 활용하는 수학 학습 공간" },
-  { floor: "02", name: "하둔헤어", detail: "헤어 살롱", kind: "BEAUTY", image: "/images/floors/02-hair-salon.svg", imageAlt: "거울과 스타일링 의자가 있는 헤어 살롱" },
-  { floor: "01", name: "입점 정보 확인 중", detail: "자세한 내용은 문의해 주세요", kind: "COMING SOON", image: "/images/floors/01-retail-space.svg", imageAlt: "새로운 입점을 기다리는 1층 상가 전면" },
+  { floor: "08", name: "UBK", detail: "UPGRADE BTM KOREA", kind: "BUSINESS", image: "https://images.unsplash.com/photo-1765371512971-9d4da531d004?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "책상과 업무 공간이 있는 현대적인 사무실 사진", photoCredit: "Caroline Badran · Unsplash" },
+  { floor: "07", name: "타임PLUS학원", detail: "초등 영재관", kind: "EDUCATION", image: "https://images.unsplash.com/photo-1740635341299-3b8e3490f546?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "책상과 의자가 놓인 초등학교 교실 사진", photoCredit: "Nathan Cima · Unsplash" },
+  { floor: "06", name: "타임학원", detail: "중·고등관", kind: "EDUCATION", image: "https://images.unsplash.com/photo-1719159381962-4170890ada4e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "칠판과 책상이 있는 중고등 교실 사진", photoCredit: "Haseeb Modi · Unsplash" },
+  { floor: "05", name: "프리미엄 1:1 PT센터", detail: "다이어트 · 통증 케어 · 자세 개선", kind: "WELLNESS", image: "https://images.unsplash.com/photo-1556817411-92f5ec899a55?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "트레이너와 운동 기구가 있는 피트니스 공간 사진", photoCredit: "Victor Freitas · Unsplash" },
+  { floor: "04", name: "멘토즈 스터디카페", detail: "집중을 위한 학습 공간", kind: "STUDY", image: "https://images.unsplash.com/photo-1782080226304-b33c0a95a8bc?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "책장과 학습 테이블이 있는 조용한 도서관 사진", photoCredit: "Joey Zhou · Unsplash" },
+  { floor: "03", name: "움직이는 수학: 밈", detail: "수학 교육", kind: "EDUCATION", image: "https://images.unsplash.com/photo-1758685845906-6f705cde4fb7?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "수학 공식이 적힌 칠판 앞의 교사 사진", photoCredit: "Vitaly Gariev · Unsplash" },
+  { floor: "02", name: "하둔헤어", detail: "헤어 살롱", kind: "BEAUTY", image: "https://images.unsplash.com/photo-1781450090585-1a511b7066d9?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "아치형 거울과 미용 의자, 나무 바닥이 있는 헤어 살롱 사진", photoCredit: "Barney Goodman · Unsplash" },
+  { floor: "01", name: "입점 정보 확인 중", detail: "자세한 내용은 문의해 주세요", kind: "COMING SOON", image: "https://images.unsplash.com/photo-1742715362429-93588588b6ea?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200", imageAlt: "큰 유리창이 있는 비어 있는 상가 전면 사진", photoCredit: "Kenny Zhang · Unsplash" },
 ];
 
 export default function Home() {
@@ -58,7 +58,8 @@ export default function Home() {
         <div className="floor-list">
           {floors.map((item) => (
             <article className="floor-row" key={item.floor}>
-              <Image className="floor-image" src={item.image} alt={item.imageAlt} width={640} height={360} />
+              <Image className="floor-image" src={item.image} alt={item.imageAlt} width={640} height={360} unoptimized />
+              <span className="floor-credit">{item.photoCredit}</span>
               <span className="floor-top"><span className="floor-number">{item.floor}<small>F</small></span><span className="floor-kind">{item.kind}</span></span>
               <span className="floor-name">{item.name}</span>
               <span className="floor-bottom"><span className="floor-detail">{item.detail}</span><span className="floor-arrow">↗</span></span>
