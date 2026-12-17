@@ -23,7 +23,7 @@ export default function ZoomableBuildingPhoto() {
   useEffect(() => {
     const timer = window.setInterval(() => {
       setActiveIndex((index) => (index + 1) % photos.length);
-    }, 6000);
+    }, 3000);
     return () => window.clearInterval(timer);
   }, []);
 
