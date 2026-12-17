@@ -292,3 +292,6 @@ body { background:var(--paper); }
 @media (max-width:640px) { .snowfall i { width:4px;height:4px; } .directory-showcase { border-radius:16px; } .floor-row { border-radius:14px; } .floor-credit { margin-bottom:5px; font-size:7px; } }
 @media (prefers-reduced-motion: reduce) { .snowfall { display:none; } }
 
+/* Keep every floor photo in the same landscape 16:9 frame. */
+.floor-image { height:auto; aspect-ratio:16 / 9; object-fit:cover; object-position:center; }
+
