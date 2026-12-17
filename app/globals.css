@@ -223,3 +223,19 @@ button { font: inherit; }
   .hero-note { bottom: 12px; }
   .hero-slider-dots { bottom: 12px; }
 }
+
+/* Use each selected building photo as the full-bleed hero background. */
+.hero-photo-backdrop { display: none; }
+.hero-image.hero-photo-trigger {
+  background-image: linear-gradient(90deg,rgba(12,21,19,.78) 0%,rgba(12,21,19,.55) 42%,rgba(12,21,19,.08) 100%),var(--slide-image);
+  background-size: cover,cover;
+  background-position: center,center 48%;
+  background-repeat: no-repeat;
+}
+@media (max-width: 640px) {
+  .hero-image.hero-photo-trigger {
+    background-image: linear-gradient(180deg,rgba(12,21,19,.16) 0%,rgba(12,21,19,.16) 30%,rgba(12,21,19,.66) 68%,#111b19 100%),var(--slide-image);
+    background-size: cover,cover;
+    background-position: center,center center;
+  }
+}
