@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Middle and high school classroom</title><desc id="d">A focused classroom with a board and geometry diagrams</desc>
+  <rect width="640" height="360" fill="#dfe6eb"/><rect x="66" y="43" width="415" height="176" rx="5" fill="#233d3c"/>
+  <path d="M91 73h363" stroke="#bfcfc4" stroke-width="4" stroke-linecap="round"/><text x="105" y="145" fill="#f2e5c9" font-size="38" font-family="Georgia,serif">x² + y²</text>
+  <path d="m319 178 45-60 45 60z" fill="none" stroke="#df9b73" stroke-width="6"/><circle cx="365" cy="153" r="6" fill="#df9b73"/>
+  <path d="M64 233h510" stroke="#384e49" stroke-width="9"/>
+  <path d="M119 252h196l-18 23H136z" fill="#8da8ae"/><path d="M150 275v48m135-48v48" stroke="#536c6d" stroke-width="8"/>
+  <path d="M349 252h198l-18 23H366z" fill="#d19b73"/><path d="M381 275v48m133-48v48" stroke="#536c6d" stroke-width="8"/>
+  <rect x="515" y="65" width="65" height="132" rx="3" fill="#f1eee3"/><path d="M531 87h32m-32 20h23m-23 21h31m-31 21h18" stroke="#788e8c" stroke-width="5" stroke-linecap="round"/>
+  <rect y="327" width="640" height="33" fill="#c8d4d9"/>
+</svg>
+

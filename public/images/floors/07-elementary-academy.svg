@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Elementary learning room</title><desc id="d">Bright classroom with a star drawing, books and student desks</desc>
+  <rect width="640" height="360" fill="#f0e3ce"/><rect x="70" y="39" width="360" height="183" rx="8" fill="#315b52"/>
+  <rect x="83" y="52" width="334" height="157" rx="4" fill="#e5eadb"/><path d="m248 78 12 24 27 4-20 18 5 27-24-13-24 13 5-27-20-18 27-4z" fill="#e9a06f"/>
+  <path d="M116 173h257" stroke="#9aab9d" stroke-width="5" stroke-linecap="round"/><path d="M123 192h180" stroke="#b7c3b4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M89 244h232l-20 23H107z" fill="#c77a57"/><path d="M124 267v58m159-58v58" stroke="#55675d" stroke-width="9"/>
+  <path d="M367 252h203l-20 21H385z" fill="#d7a56c"/><path d="M401 273v48m131-48v48" stroke="#69796f" stroke-width="8"/>
+  <rect x="439" y="73" width="106" height="122" rx="4" fill="#d9c18f"/><path d="M455 94h74m-74 18h61m-61 18h70m-70 18h49" stroke="#977c56" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="559" cy="63" r="28" fill="#e6a67b"/><path d="M559 44v38m-19-19h38" stroke="#fff1dc" stroke-width="5" stroke-linecap="round"/>
+  <rect y="328" width="640" height="32" fill="#d5c4a7"/>
+</svg>
+

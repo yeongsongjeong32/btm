@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Math learning space</title><desc id="d">A math learning room with geometric shapes and colorful learning blocks</desc>
+  <rect width="640" height="360" fill="#efe0d5"/><rect x="58" y="39" width="380" height="182" rx="7" fill="#f8f4e8"/>
+  <path d="M80 77h336" stroke="#d9d7c8" stroke-width="4"/><circle cx="152" cy="138" r="42" fill="#d98968"/><path d="m252 179 41-79 41 79z" fill="#779384"/><rect x="363" y="107" width="43" height="67" rx="5" fill="#e2b365"/>
+  <path d="M93 198h310" stroke="#b9c5b9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M108 244h204l-22 27H128z" fill="#55796d"/><path d="M140 271v52m137-52v52" stroke="#45584f" stroke-width="9"/>
+  <path d="M352 245h196l-20 27H373z" fill="#cb805f"/><path d="M384 272v51m131-51v51" stroke="#45584f" stroke-width="9"/>
+  <circle cx="507" cy="91" r="39" fill="#f2c37c"/><path d="M490 91h34m-17-17v34" stroke="#fff7e5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M548 204v-60m-25 60h52m-47-60 20-36 20 36" fill="none" stroke="#6a8b70" stroke-width="7" stroke-linecap="round"/>
+  <rect y="328" width="640" height="32" fill="#d9c8b9"/>
+</svg>
+

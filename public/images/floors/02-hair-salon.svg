@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Hair salon</title><desc id="d">A modern salon with a tall mirror, styling chair and soft lighting</desc>
+  <rect width="640" height="360" fill="#eadbd7"/><rect x="79" y="34" width="201" height="242" rx="95" fill="#b7c9c0" stroke="#fff8f0" stroke-width="12"/>
+  <path d="M109 87q70-62 141 0v151H109z" fill="#dce7df"/><path d="M126 216q54-99 108 0" fill="none" stroke="#9cb4a5" stroke-width="8"/>
+  <path d="M88 278h183" stroke="#98765f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M375 102q51-61 102 0v69q0 41-51 41t-51-41z" fill="#c77958"/><path d="M382 151h88v36q0 25-44 25t-44-25z" fill="#d99676"/>
+  <path d="M420 214v38m-33 0h67m-61 0-22 52m77-52 20 52" fill="none" stroke="#465a51" stroke-width="11" stroke-linecap="round"/>
+  <path d="M524 247v-75m-30 75h60m-51-75 21-37 21 37" fill="none" stroke="#64816b" stroke-width="7" stroke-linecap="round"/><ellipse cx="524" cy="170" rx="20" ry="27" fill="#8da98c"/>
+  <circle cx="532" cy="72" r="34" fill="#f4c998"/><circle cx="532" cy="72" r="15" fill="#fff4e2"/>
+  <rect y="328" width="640" height="32" fill="#d7c6bd"/>
+</svg>
+

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Business office</title><desc id="d">Large windows, a desk and a laptop in a calm office</desc>
+  <rect width="640" height="360" fill="#dfe8df"/><circle cx="90" cy="58" r="42" fill="#f3c58e"/>
+  <rect x="276" y="42" width="294" height="178" rx="5" fill="#f8f4e9"/><path d="M374 42v178m98-178v178M276 131h294" stroke="#8ba095" stroke-width="7"/>
+  <path d="M285 205 340 125l40 80m10 0 63-98 73 98" fill="#b8c9b8"/><path d="M280 218h302" stroke="#31433d" stroke-width="8"/>
+  <path d="M112 240h390l-34 36H145z" fill="#b86e4e"/><path d="M157 276v54m302-54v54" stroke="#52635b" stroke-width="10"/>
+  <rect x="253" y="183" width="103" height="58" rx="5" fill="#273b37"/><rect x="263" y="191" width="83" height="43" rx="2" fill="#a9c6bc"/><path d="M244 244h121l-9 8h-104z" fill="#64756d"/>
+  <path d="M548 248v-51m-22 51h46m-39-51 15-28 15 28" fill="none" stroke="#55745e" stroke-width="7" stroke-linecap="round"/><ellipse cx="549" cy="193" rx="17" ry="24" fill="#668b6d"/>
+  <rect y="330" width="640" height="30" fill="#c8d6cb"/>
+</svg>
+

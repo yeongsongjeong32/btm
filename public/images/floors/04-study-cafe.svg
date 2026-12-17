@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Study cafe</title><desc id="d">Quiet study desks with a warm lamp, books and coffee</desc>
+  <rect width="640" height="360" fill="#d6e2dc"/><rect x="50" y="42" width="540" height="176" rx="6" fill="#f5f1e7"/>
+  <path d="M72 73h495M72 93h495" stroke="#d1d9cf" stroke-width="5"/><path d="M129 42v176m180-176v176m180-176v176" stroke="#e0e5dc" stroke-width="5"/>
+  <path d="M48 238h543l-30 32H78z" fill="#87664e"/><path d="M99 270v57m425-57v57" stroke="#42534c" stroke-width="9"/>
+  <path d="M220 119 250 74l30 45z" fill="#d98c62"/><path d="M250 119v54" stroke="#43574e" stroke-width="7"/><path d="M218 174h64" stroke="#d9a474" stroke-width="9" stroke-linecap="round"/>
+  <rect x="350" y="183" width="94" height="10" rx="3" fill="#b16f4f"/><rect x="362" y="168" width="83" height="12" rx="3" fill="#e1ae70"/><rect x="380" y="151" width="72" height="14" rx="3" fill="#638474"/>
+  <path d="M476 216h54l-5 31h-43z" fill="#738e82"/><path d="M529 222q25 0 13 19h-16" fill="none" stroke="#738e82" stroke-width="7"/>
+  <circle cx="565" cy="275" r="32" fill="#dfb277"/><path d="M549 274q16-30 32 0" fill="none" stroke="#fff4df" stroke-width="5"/>
+  <rect y="328" width="640" height="32" fill="#c3d2c9"/>
+</svg>
+
