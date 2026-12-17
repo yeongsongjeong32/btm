@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
-  <title id="t">Math learning space</title><desc id="d">A math learning room with geometric shapes and colorful learning blocks</desc>
-  <rect width="640" height="360" fill="#efe0d5"/><rect x="58" y="39" width="380" height="182" rx="7" fill="#f8f4e8"/>
-  <path d="M80 77h336" stroke="#d9d7c8" stroke-width="4"/><circle cx="152" cy="138" r="42" fill="#d98968"/><path d="m252 179 41-79 41 79z" fill="#779384"/><rect x="363" y="107" width="43" height="67" rx="5" fill="#e2b365"/>
-  <path d="M93 198h310" stroke="#b9c5b9" stroke-width="5" stroke-linecap="round"/>
-  <path d="M108 244h204l-22 27H128z" fill="#55796d"/><path d="M140 271v52m137-52v52" stroke="#45584f" stroke-width="9"/>
-  <path d="M352 245h196l-20 27H373z" fill="#cb805f"/><path d="M384 272v51m131-51v51" stroke="#45584f" stroke-width="9"/>
-  <circle cx="507" cy="91" r="39" fill="#f2c37c"/><path d="M490 91h34m-17-17v34" stroke="#fff7e5" stroke-width="7" stroke-linecap="round"/>
-  <path d="M548 204v-60m-25 60h52m-47-60 20-36 20 36" fill="none" stroke="#6a8b70" stroke-width="7" stroke-linecap="round"/>
-  <rect y="328" width="640" height="32" fill="#d9c8b9"/>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d"><title id="t">움직이는 수학: 밈</title><desc id="d">도형 교구와 아동용 책상이 있는 수학 교실</desc><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#dcecf4"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d2e1e3"/><stop offset="1" stop-color="#afc1c5"/></linearGradient></defs><rect width="640" height="360" fill="url(#bg)"/><rect y="260" width="640" height="100" fill="url(#floor)"/><path d="M0 261h640" stroke="#fff" stroke-opacity=".7" stroke-width="5"/><rect x='38' y='34' width='564' height='171' rx='10' fill='#fff6e8'/><path d='M58 57h524' stroke='#deded3' stroke-width='4'/><circle cx='153' cy='123' r='43' fill='#eb9a78'/><path d='m277 170 44-85 44 85z' fill='#79a596'/><rect x='414' y='94' width='58' height='75' rx='7' fill='#edc16f'/><path d='M57 190h526' stroke='#afc6bd' stroke-width='5'/><path d='M67 228h224l-19 26H85zM348 228h225l-20 26H367z' fill='#6d9083'/><path d='M104 254v66m153-66v66m127-66v66m151-66v66' stroke='#465b52' stroke-width='9'/><circle cx='510' cy='72' r='27' fill='#f1ca7b'/><path d='M493 72h34m-17-17v34' stroke='white' stroke-width='6'/></svg>

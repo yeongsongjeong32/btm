@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
-  <title id="t">Personal training studio</title><desc id="d">A clean training space with dumbbells, a mat and indoor plants</desc>
-  <rect width="640" height="360" fill="#ead9ca"/><path d="M0 80h640M0 160h640" stroke="#f6eee4" stroke-width="8"/>
-  <rect x="42" y="36" width="180" height="188" rx="7" fill="#f8f4eb"/><path d="M132 36v188M42 130h180" stroke="#acb9ad" stroke-width="7"/>
-  <path d="M59 205h212" stroke="#31443e" stroke-width="9"/>
-  <rect x="264" y="248" width="259" height="47" rx="7" fill="#c86b4b"/><path d="M282 295v26m221-26v26" stroke="#465750" stroke-width="9"/>
-  <path d="M324 130h95m-78-21v43m61-43v43" stroke="#283a36" stroke-width="12" stroke-linecap="round"/><rect x="306" y="103" width="15" height="54" rx="5" fill="#52645a"/><rect x="420" y="103" width="15" height="54" rx="5" fill="#52645a"/>
-  <circle cx="499" cy="85" r="34" fill="#e7ac75"/><path d="M499 119v86m0-54-41 33m41-31 34 20m-34 32-30 53m30-53 38 47" fill="none" stroke="#536c60" stroke-width="14" stroke-linecap="round"/>
-  <path d="M565 245v-59m-27 59h55m-49-59 21-38 21 38" fill="none" stroke="#55755c" stroke-width="7" stroke-linecap="round"/><ellipse cx="566" cy="185" rx="20" ry="25" fill="#73906f"/>
-  <rect y="327" width="640" height="33" fill="#d6c4b2"/>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d"><title id="t">프리미엄 PT센터</title><desc id="d">운동 매트와 웨이트 기구, 트레이닝 공간</desc><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#dcecf4"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d2e1e3"/><stop offset="1" stop-color="#afc1c5"/></linearGradient></defs><rect width="640" height="360" fill="url(#bg)"/><rect y="260" width="640" height="100" fill="url(#floor)"/><path d="M0 261h640" stroke="#fff" stroke-opacity=".7" stroke-width="5"/><rect x='40' y='35' width='180' height='170' rx='9' fill='#cce3df'/><path d='M130 35v170M40 120h180' stroke='white' stroke-width='8'/><path d='M0 90h640M0 175h640' stroke='#f1e2d4' stroke-width='8'/><rect x='65' y='265' width='505' height='42' rx='16' fill='#557e73'/><path d='M100 307v19m430-19v19' stroke='#3b514c' stroke-width='9'/><path d='M278 94h115m-90-22v44m66-44v44' stroke='#293c40' stroke-width='12' stroke-linecap='round'/><rect x='254' y='65' width='18' height='58' rx='6' fill='#526d6a'/><rect x='397' y='65' width='18' height='58' rx='6' fill='#526d6a'/><circle cx='492' cy='83' r='23' fill='#e8b795'/><path d='M492 106v76m0-42-39 25m39-25 40 23m-40 19-32 48m32-48 41 45' fill='none' stroke='#466b5b' stroke-width='13' stroke-linecap='round'/></svg>

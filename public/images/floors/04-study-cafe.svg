@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
-  <title id="t">Study cafe</title><desc id="d">Quiet study desks with a warm lamp, books and coffee</desc>
-  <rect width="640" height="360" fill="#d6e2dc"/><rect x="50" y="42" width="540" height="176" rx="6" fill="#f5f1e7"/>
-  <path d="M72 73h495M72 93h495" stroke="#d1d9cf" stroke-width="5"/><path d="M129 42v176m180-176v176m180-176v176" stroke="#e0e5dc" stroke-width="5"/>
-  <path d="M48 238h543l-30 32H78z" fill="#87664e"/><path d="M99 270v57m425-57v57" stroke="#42534c" stroke-width="9"/>
-  <path d="M220 119 250 74l30 45z" fill="#d98c62"/><path d="M250 119v54" stroke="#43574e" stroke-width="7"/><path d="M218 174h64" stroke="#d9a474" stroke-width="9" stroke-linecap="round"/>
-  <rect x="350" y="183" width="94" height="10" rx="3" fill="#b16f4f"/><rect x="362" y="168" width="83" height="12" rx="3" fill="#e1ae70"/><rect x="380" y="151" width="72" height="14" rx="3" fill="#638474"/>
-  <path d="M476 216h54l-5 31h-43z" fill="#738e82"/><path d="M529 222q25 0 13 19h-16" fill="none" stroke="#738e82" stroke-width="7"/>
-  <circle cx="565" cy="275" r="32" fill="#dfb277"/><path d="M549 274q16-30 32 0" fill="none" stroke="#fff4df" stroke-width="5"/>
-  <rect y="328" width="640" height="32" fill="#c3d2c9"/>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d"><title id="t">멘토즈 스터디카페</title><desc id="d">개인 칸막이 책상과 스탠드, 책이 있는 학습 공간</desc><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#dcecf4"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d2e1e3"/><stop offset="1" stop-color="#afc1c5"/></linearGradient></defs><rect width="640" height="360" fill="url(#bg)"/><rect y="260" width="640" height="100" fill="url(#floor)"/><path d="M0 261h640" stroke="#fff" stroke-opacity=".7" stroke-width="5"/><rect x='38' y='34' width='564' height='168' rx='10' fill='#f8f2e5'/><path d='M60 60h520M60 81h520M180 34v168m142-168v168m142-168v168' stroke='#d8e2dc' stroke-width='5'/><path d='M47 224h546l-26 30H74z' fill='#8e674b'/><path d='M92 254v69m443-69v69' stroke='#455951' stroke-width='10'/><path d='m160 137 30-48 30 48z' fill='#d99164'/><path d='M190 137v50m-28 0h58' stroke='#465b52' stroke-width='6'/><rect x='297' y='179' width='85' height='10' rx='3' fill='#bd7955'/><rect x='305' y='162' width='78' height='13' rx='3' fill='#dfb66f'/><rect x='322' y='143' width='65' height='16' rx='3' fill='#718e7e'/><rect x='428' y='153' width='49' height='39' rx='4' fill='#293f4a'/><rect x='434' y='159' width='37' height='27' fill='#a7dae2'/></svg>

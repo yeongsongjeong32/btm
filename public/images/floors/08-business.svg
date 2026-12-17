@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
-  <title id="t">Business office</title><desc id="d">Large windows, a desk and a laptop in a calm office</desc>
-  <rect width="640" height="360" fill="#dfe8df"/><circle cx="90" cy="58" r="42" fill="#f3c58e"/>
-  <rect x="276" y="42" width="294" height="178" rx="5" fill="#f8f4e9"/><path d="M374 42v178m98-178v178M276 131h294" stroke="#8ba095" stroke-width="7"/>
-  <path d="M285 205 340 125l40 80m10 0 63-98 73 98" fill="#b8c9b8"/><path d="M280 218h302" stroke="#31433d" stroke-width="8"/>
-  <path d="M112 240h390l-34 36H145z" fill="#b86e4e"/><path d="M157 276v54m302-54v54" stroke="#52635b" stroke-width="10"/>
-  <rect x="253" y="183" width="103" height="58" rx="5" fill="#273b37"/><rect x="263" y="191" width="83" height="43" rx="2" fill="#a9c6bc"/><path d="M244 244h121l-9 8h-104z" fill="#64756d"/>
-  <path d="M548 248v-51m-22 51h46m-39-51 15-28 15 28" fill="none" stroke="#55745e" stroke-width="7" stroke-linecap="round"/><ellipse cx="549" cy="193" rx="17" ry="24" fill="#668b6d"/>
-  <rect y="330" width="640" height="30" fill="#c8d6cb"/>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d"><title id="t">비즈니스 오피스</title><desc id="d">통창과 노트북 책상이 있는 업무 공간</desc><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#dcecf4"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d2e1e3"/><stop offset="1" stop-color="#afc1c5"/></linearGradient></defs><rect width="640" height="360" fill="url(#bg)"/><rect y="260" width="640" height="100" fill="url(#floor)"/><path d="M0 261h640" stroke="#fff" stroke-opacity=".7" stroke-width="5"/><rect x='35' y='35' width='570' height='160' rx='12' fill='#d6eff2'/><path d='M220 35v160m180-160v160M35 135h570' stroke='white' stroke-width='10'/><path d='M42 172q60-65 120 0v23H42m74 0q75-90 150 0m55 0q80-70 155 0' fill='#82aaa0'/><path d='M102 230h420l-28 29H130z' fill='#986548'/><path d='M147 259v66m335-66v66' stroke='#475c5c' stroke-width='12'/><rect x='261' y='190' width='104' height='58' rx='6' fill='#273c4a'/><rect x='269' y='198' width='88' height='43' fill='#a4dce5'/><path d='M250 248h127l-9 9H260z' fill='#5f777b'/><path d='M78 244v-50m-22 50h44m-39-50 17-30 17 30' fill='none' stroke='#477458' stroke-width='7'/><ellipse cx='78' cy='191' rx='18' ry='22' fill='#70a077'/></svg>
