@@ -4,12 +4,12 @@ import Image from "next/image";
 import { useEffect, useState, type CSSProperties } from "react";
 
 const photos = [
-  { src: "/images/slide-01.jpg", alt: "BTM 빌딩 입점 안내판과 외관" },
   { src: "/images/slide-02.jpg", alt: "BTM 빌딩 전면과 주변 거리" },
   { src: "/images/slide-03.jpg", alt: "BTM 빌딩 전체 전경" },
   { src: "/images/slide-04.jpg", alt: "BTM 빌딩 측면 외관" },
   { src: "/images/slide-05.jpg", alt: "BTM 빌딩 후면 외관" },
   { src: "/images/slide-06.jpg", alt: "BTM 빌딩과 주변 도로" },
+  { src: "/images/slide-01.jpg", alt: "BTM 빌딩 입점 안내판과 외관" },
 ];
 
 export default function ZoomableBuildingPhoto() {

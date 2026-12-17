@@ -52,11 +52,11 @@ export default function Home() {
         </div>
         <div className="floor-list">
           {floors.map((item) => (
-            <a className="floor-row" href="#location" key={item.floor}>
+            <article className="floor-row" key={item.floor}>
               <span className="floor-top"><span className="floor-number">{item.floor}<small>F</small></span><span className="floor-kind">{item.kind}</span></span>
               <span className="floor-name">{item.name}</span>
               <span className="floor-bottom"><span className="floor-detail">{item.detail}</span><span className="floor-arrow">↗</span></span>
-            </a>
+            </article>
           ))}
         </div>
         <p className="directory-footnote"><span>*</span> 1층 입점 및 임대 문의는 아래 연락처로 문의해 주세요.</p>

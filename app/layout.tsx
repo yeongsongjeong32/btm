@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "BTM 빌딩 | 도심의 새로운 공간",
-  description: "일상과 비즈니스가 자연스럽게 만나는 BTM 빌딩을 소개합니다.",
+  title: "BTM 빌딩 | 부산 동래 복합공간",
+  description: "부산 동래구 여고로51번길 12, BTM 빌딩의 건물 소개와 층별 입점 정보를 확인하세요.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

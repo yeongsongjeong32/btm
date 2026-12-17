@@ -206,3 +206,20 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* Keep the building legible in the mobile hero, with copy on the darker fade. */
+.floor-row { cursor: default; }
+.floor-row:hover { transform: none; border-color: #dfdbd1; background: rgba(255,253,248,.75); color: var(--ink); }
+.floor-row:hover .floor-detail { color: #737a74; }
+@media (max-width: 640px) {
+  .hero { height: min(780px,92svh); min-height: 680px; max-height: none; }
+  .hero-image.hero-photo-trigger {
+    background-image: linear-gradient(180deg,rgba(17,27,25,.08) 0%,rgba(17,27,25,.04) 28%,rgba(17,27,25,.55) 51%,#111b19 78%),var(--slide-image);
+    background-size: 100% 100%,auto 75%;
+    background-position: center,center top;
+  }
+  .hero-content { bottom: 16%; }
+  .hero-stamp { display: none; }
+  .hero-note { bottom: 12px; }
+  .hero-slider-dots { bottom: 12px; }
+}
