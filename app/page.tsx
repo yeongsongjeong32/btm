@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ZoomableBuildingPhoto from "./ZoomableBuildingPhoto";
 import BtmLogo from "./BtmLogo";
 
@@ -50,6 +51,9 @@ export default function Home() {
           <div><p className="eyebrow accent">02 / FIND YOUR PLACE</p><h2>층별 안내<span className="heading-period">.</span></h2></div>
           <p>필요한 공간을 층별로 확인해 보세요.<br />입점 현황에 따라 구성은 달라질 수 있습니다.</p>
         </div>
+        <figure className="directory-showcase">
+          <Image src="/images/btm-representative.svg" alt="부산 동래 BTM 빌딩 전경과 8층 복합공간 소개" width={1600} height={640} />
+        </figure>
         <div className="floor-list">
           {floors.map((item) => (
             <article className="floor-row" key={item.floor}>
@@ -91,3 +95,4 @@ export default function Home() {
     </main>
   );
 }
+
